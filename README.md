@@ -1,7 +1,7 @@
 ## Usage
 
 ```bash
-bun add -d @bergbok/prettier-config
+vp add -D @bergbok/prettier-config
 ```
 
 ```diff
